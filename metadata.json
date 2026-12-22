@@ -1,0 +1,6 @@
+{
+  "name": "Microbit Jarvis",
+  "description": "Connect a BBC micro:bit via USB Web Serial or Python bridge to a concise Gemini-powered Jarvis assistant with 5x5 LED matrix simulation, voice control, and function calling.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
